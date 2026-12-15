@@ -1,4 +1,3 @@
-# DataCenter-AI
 # DataCenter AI: Cloud Incident Classification and Search
 
 ## Project Overview
